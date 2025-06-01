@@ -33,11 +33,11 @@ Here we can see keys and values easily, and we can also see how keys can be nest
 What's really important to us is the way that values are structured. Depending on if the text is meant to be a single line or multiple lines, it can be structured in two different ways. In the `Cultures.Common` category we can find an example for each of these two scenarios:  
 
 ```
-// This is an example of a single line localization value
+# This is an example of a single line localization value
 
 StandardSubtitle: Standard
 
-// This is an example of a multi line localization value. Notice the use of triple quotes.
+# This is an example of a multi line localization value. Notice the use of triple quotes.
 
 LocalizedFontUnavailable:
 	'''
@@ -50,11 +50,12 @@ Pretty simple, right? But, when you're going to actually contribute, the file wo
 
 ```
 // StandardSubtitle: Standard
-		/* LocalizedFontUnavailable:
-			'''
-			This language cannot be used because it requires a font that is currently not in the mod.
-			Please wait for the next update!
-			''' */
+
+/* LocalizedFontUnavailable:
+	'''
+	This language cannot be used because it requires a font that is currently not in the mod.
+	Please wait for the next update!
+	''' */
 ```
 
 Alright, this is pretty simple to work with too. When a single line localization key has two slashes at the start (`//`), that means it's **commented out.** This essentially means that the localization value will not be loaded into the game. You want to keep these slashes if, and only if, you have not translated that key's value yet. This will allow the game to properly handle untranslated things, by falling back to a default language.  
