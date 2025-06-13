@@ -23,7 +23,7 @@ Now you have everything ready. You can now boot up tModLoader, go into the `Work
 
 Now, you can open up the localization files and edit them. Once you save the files, and if you've done everything correctly, a message will pop up in the game chat telling you that a localization file will be reloaded, this is a really fast process and you'll be able to see your translations live in-game.  
 
-In order for your fork to receive your changes, you must push those changes to your fork, again, a really simple process and you can just look up how to do it.    
+In order for your fork to receive your changes, you must push those changes to your fork. Again, a really simple process and you can just look up how to do it.    
 
 ### Contribute directly (no testing)  
 
