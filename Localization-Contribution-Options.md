@@ -12,14 +12,29 @@ In order to use GitHub for contributing translations, you must first create a fo
 
 Now you've created a fork. You can do one of two things here, depending on whether you want to test your localization changes live yourself, or simply contribute directly without testing.  
 
-### Testing Localization and seeing live changes  
+### Testing Localization and seeing live changes (AS OF 06-15-2025 YOU CAN'T DO THIS CUZ THE LANGUAGE MENU DOESN'T WORK, WAIT FOR ME TO FIX IT)
 
 This is a very handy tModLoader feature, but you need to have the mod's source code cloned directly into your computer. If you're a Git beginner, I recommend using a GUI client. I personally use [GitHub Desktop](https://desktop.github.com/download/).  
 
 Once you've decided on your preferred way of using Git, you must clone your fork into tModLoader's ModSources folder, which is found here (in Windows, at least.): `C:\Users\YourUser\Documents\My Games\Terraria\tModLoader`. (If you can't find the ModSources folder inside the tModLoader folder, you can manually create it.)  
 If you don't know how to clone a repository from GitHub, look up how to do it with your preferred Git GUI or CLI.  
 
-Now you have everything ready. You can now boot up tModLoader, go into the `Workshop` menu from the main menu, and click `Develop Mods`. `MoreLocales` should show up inside the `Mod Sources` window, and you can click `Build + Reload` to create your own local copy of the mod and use it. No, you do not need to delete the version you got from the Steam Workshop before you do this. tModLoader will automatically use your own local copy because making it overwrites the `.tmod` file.  
+Now you have everything ready. You can now boot up tModLoader, go into the `Workshop` menu from the main menu, and click `Develop Mods`. `MoreLocales` should show up inside the `Mod Sources` window.  
+
+You might be tempted to use `Build & Reload` here, but it won't work! This is because Localization Plus relies on an external library, and tMod's Build & Reload feature doesn't support it. Instead, here's what you should do:  
+
+***
+
+1. Go to the mod's folder in ModSources.
+2. Open a terminal here. On Windows, this is as simple as right clicking somewhere inside the folder, and clicking `Open in Terminal`.
+3. Run the command `dotnet build`.
+4. Now, you have your own local copy of the mod! It is automatically placed in the mods folder, so you don't need to do anything else here.
+
+If the `dotnet build` command gives you an error, you might need to [download the .NET 8.0 SDK.](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+
+No, you do not need to delete the version you got from the Steam Workshop before you do this. tModLoader will automatically use your own local copy because making it overwrites the `.tmod` file.  
+
+***
 
 Now, you can open up the localization files and edit them. Once you save the files, and if you've done everything correctly, a message will pop up in the game chat telling you that a localization file will be reloaded, this is a really fast process and you'll be able to see your translations live in-game.  
 
