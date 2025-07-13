@@ -12,7 +12,7 @@ In order to use GitHub for contributing translations, you must first create a fo
 
 Now you've created a fork. You can do one of two things here, depending on whether you want to test your localization changes live yourself, or simply contribute directly without testing.  
 
-### Testing Localization and seeing live changes (AS OF 06-15-2025 YOU CAN'T DO THIS CUZ THE LANGUAGE MENU DOESN'T WORK, WAIT FOR ME TO FIX IT)
+### Testing Localization and seeing live changes
 
 This is a very handy tModLoader feature, but you need to have the mod's source code cloned directly into your computer. If you're a Git beginner, I recommend using a GUI client. I personally use [GitHub Desktop](https://desktop.github.com/download/).  
 
@@ -21,7 +21,7 @@ If you don't know how to clone a repository from GitHub, look up how to do it wi
 
 Now you have everything ready. You can now boot up tModLoader, go into the `Workshop` menu from the main menu, and click `Develop Mods`. `MoreLocales` should show up inside the `Mod Sources` window.  
 
-You might be tempted to use `Build & Reload` here, but it won't work! This is because Localization Plus relies on an external library, and tMod's Build & Reload feature doesn't support it. Instead, here's what you should do:  
+**You might be tempted to use `Build & Reload` here, but it won't work!** This is because Localization Plus relies on an external library, and tMod's Build & Reload feature doesn't support it. Instead, here's what you should do:  
 
 ***
 
