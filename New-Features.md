@@ -41,3 +41,16 @@ Some of the things you can do include:
 * Writing manipulated localization files back to disk using the `LocalizationFile.WriteToDisk()` extension method.
 * Extracting vanilla localization files at various levels of parsing (I recommend using `LangUtils.GetVanillaLanguageFilesForCultureFlattened()` since the result is cached for speed).
 * Extracting vanilla localization values from multiple cultures using `LangUtils.GetVanillaLocalizationValues()`.
+
+### Checking if Other Mods Localize for a Specific Culture
+
+If you want to know if a `Mod` contains localizations for, say, `es-ES`, you can do so easily:  
+
+```cs
+if (mod.HasLocalizationsFor("es-ES"))
+{
+    // This mod has es-ES localization files!
+}
+```
+
+This method also works for custom cultures.
