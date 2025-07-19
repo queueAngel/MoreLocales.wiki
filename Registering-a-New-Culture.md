@@ -2,6 +2,8 @@
 
 One of Localization Plus' features is the ability for modders to add their own localizable cultures. The process is quite simple, but you **will** need to have `MoreLocales.dll` as a project reference. You can use either a weak reference or a strong reference, but note that a strong reference will require Localization Plus to be downloaded by the player.  
 
+**The .dll file is available as a release on this repo! You can also download the .xml file and put it next to the .dll file when referencing to get documentation!**
+
 Localization Plus does not have an API via `Mod.Call` due to usage complexity and difficulty to maintain.  
 
 For more info on crossmodding, [you may read the guide on the tModLoader wiki.](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content)  
