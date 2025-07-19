@@ -8,9 +8,16 @@ This wouldn't be Localization **Plus** without adding a couple extra features fo
 
 Do you speak a language where the form of used adjectives changes according to the thing they're describing? I've added support for these cases when it comes to item prefixes! Some languages also order these differently, so I've added support for that too.
 
-PLACEHOLDERPLACEHOLDERPLACEHOLDER
-
 (Both of these can be freely turned on or off inside the mod's configuration too!)
+
+Below you can see an example in es-ES.
+
+1. Smart Prefix Inflection and Smart Prefix Position toggled on
+2. Only Smart Prefix Position toggled on
+3. Only Smart Prefix Inflection toggled on
+4. None toggled on (Vanilla)
+
+<img width="262" height="116" alt="asdasdadsdassdadasdasdasdas" src="https://github.com/user-attachments/assets/417ed177-39b7-4a77-ae3b-a12e3aaffd6a" />
 
 ## Features for developers
 
