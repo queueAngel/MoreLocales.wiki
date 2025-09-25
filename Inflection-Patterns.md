@@ -13,7 +13,7 @@ There are currently four types of patterns. Each type functions a little differe
 
 Should be simple enough to understand; a pattern `-a` would look for an 'a' at the end of a word, a pattern `b-` for a 'b' at the start of a word, `c` would match with a word that's exactly "c".  
 
-For `Nonexistent`, the behavior depends on the current [main table](https://github.com/queueAngel/MoreLocales/wiki/Inflection-Files-(LPlus-Files)#inflection-paradigms-fields-aka-the-main-table). When you hit a `Nonexistent` pattern, the mod will look for patterns in the same paradigm that best approximate its position.
+For `Nonexistent`, the behavior depends on the current [main table](https://github.com/queueAngel/MoreLocales/wiki/Inflection-Files-(LPlus-Files)#inflection-paradigms-fields-aka-the-main-table). When you hit a `Nonexistent` pattern, the mod will look for patterns in the same paradigm that best approximate its inflection.
 
 This is useful for adjectives that, let's say, only have singular and plural forms, but are genderless; you could only fill out one gender, then leave everything else `Nonexistent`, leaving it to the mod to determine which form to use.
 
