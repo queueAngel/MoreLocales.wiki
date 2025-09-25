@@ -16,6 +16,8 @@ The file itself is really just a text file, but with the .lplus extension (which
 
 Anyway, here's the 'specification'.
 
+**Note:** Inflection files use inflection patterns. Read about those [here.](https://github.com/queueAngel/MoreLocales/wiki/Inflection-Patterns)
+
 # The .lplus Format
 
 LPlus files are UTF-8 text files, just like the Hjson files used by tModLoader for localization. This is their structure:
@@ -63,7 +65,7 @@ It does not take any tags.
 Everything in this section is optional, as it depends on what language you're working with.
 
 ### `Word` Field
-The `Word` field resides directly in this section. It contains a set of inflection patterns that should be skipped when trying to determine the inflection of a multiword name. Generally, these should be conjunctions, particles, and other linguistic units that are not relevant to recognizing inflection.
+The `Word` field resides directly in this section. It contains a set of [inflection patterns](https://github.com/queueAngel/MoreLocales/wiki/Inflection-Patterns) that should be skipped when trying to determine the inflection of a multiword name. Generally, these should be conjunctions, particles, and other linguistic units that are not relevant to recognizing inflection.
 
 Note that if you do include the `Word` field, it **must** be the first field in the section. Otherwise, an error will be thrown.
 
