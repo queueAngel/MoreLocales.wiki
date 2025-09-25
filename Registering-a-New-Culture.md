@@ -30,7 +30,11 @@ LocalizationPlus provides you with the `MoreLocalesAPI.RegisterCulture` method, 
 
 Some examples of using `MoreLocalesAPI.RegisterCulture` can be found inside this repository, specifically inside `MoreLocalesAPI.RegisterVanillaCultures` and `MoreLocalesAPI.RegisterNativeCustomCultures`.  
 
-All of the methods and structures involved in this process are thoroughly documented, so you should have no trouble with this.  
+All of the methods and structures involved in this process are thoroughly documented, so you should have no trouble with this. 
+
+## Beyond Registering
+
+If your culture's language has adjectives whose form change depending on the noun they're attached to, you might want to consider making an [inflection file](https://github.com/queueAngel/MoreLocales/wiki/Inflection-Files-(LPlus-Files)). These are used for item prefix stuff. It's a little incomplete, but it may prove useful.
 
 ## Conclusion  
 
