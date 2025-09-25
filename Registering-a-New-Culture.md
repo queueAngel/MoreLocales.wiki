@@ -34,7 +34,7 @@ All of the methods and structures involved in this process are thoroughly docume
 
 ## Beyond Registering
 
-If your culture's language has adjectives whose form change depending on the noun they're attached to, you might want to consider making an [inflection file](https://github.com/queueAngel/MoreLocales/wiki/Inflection-Files-(LPlus-Files)). These are used for item prefix stuff. It's a little incomplete, but it may prove useful.
+If your culture's language has adjectives whose form change depending on the noun they're attached to, you might want to consider making an [inflection file](https://github.com/queueAngel/MoreLocales/wiki/Inflection-Files-(LPlus-Files)). These are used for item prefix stuff. The system is a little incomplete, but it may prove useful.
 
 ## Conclusion  
 
