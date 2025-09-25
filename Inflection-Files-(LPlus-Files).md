@@ -157,3 +157,4 @@ Here's a couple things I already have planned for the future of working with inf
 * Smarter main table stuff, namely being able to assign patterns to just "`Plural:`" and stuff like that, instead of having to write out each gender and number combo. This would allow me to chop off two whole rows from the Russian and Polish files I believe.
 * Work on being able to change inflection files and see the changes live, just like with localization files in tModLoader.
 * I want to make making them even easier, so I might work on some Sublime Text plugin and/or VS/VSC plugin to do automatic formatting, error messsages, and autocomplete.
+* There's a huge problem with the current table format: both nouns and adjectives are treated the same, which causes inaccuracy with certain languages. We should be able to remedy this by being able to split the table into `<Nouns>` and `<Adjectives>` subsections. Current LPlus files will be treated as both (whatever that might mean).
