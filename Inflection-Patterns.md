@@ -7,7 +7,7 @@ An inflection pattern is a simple string pattern, similar to RegEx (though much 
 There are currently four types of patterns. Each type functions a little differently. Let's go over them now.
 
 * Prefix - Matches for this pattern at the start of a word. Written with one hyphen at the start (`-myPattern`).
-* Suffix - Matches for this pattern at the end of a word. Written with one hyphen at the end (`myPattern-`=.
+* Suffix - Matches for this pattern at the end of a word. Written with one hyphen at the end (`myPattern-`).
 * Whole - Matches for an exact word. Written with no hyphens at either end. (`myPattern`).
 * Nonexistent - Relegates matching to another pattern. Written as a single uppercase X. (`X`).
 
